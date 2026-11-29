@@ -1,6 +1,6 @@
 # Versus support site
 
-This repository contains only the public privacy and support pages for **Versus - Photo Compare**. The app source code is kept in a separate private repository.
+This repository contains only the public privacy and support pages for **Versus: Photo Compare**. The app source code is kept in a separate private repository.
 
 - Privacy policy: <https://federel.github.io/versus-support/privacy.html>
 - Support: <https://federel.github.io/versus-support/support.html>
